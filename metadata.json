@@ -1,0 +1,7 @@
+{
+  "name": "HS 셀러 빌더",
+  "description": "셀러를 위한 AI 기반 상세페이지 및 썸네일 자동 생성 도구",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
